@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wiiiiapis", "wiiiiapis\wiiiiapis.csproj", "{8B205664-57DA-4F75-BBE7-EB5714EA9DB5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B205664-57DA-4F75-BBE7-EB5714EA9DB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B205664-57DA-4F75-BBE7-EB5714EA9DB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B205664-57DA-4F75-BBE7-EB5714EA9DB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B205664-57DA-4F75-BBE7-EB5714EA9DB5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D876F3EC-3716-4E80-94F4-8BDE41D9688B}
+	EndGlobalSection
+EndGlobal
